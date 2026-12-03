@@ -248,6 +248,56 @@ h2.tag::before{content:"";width:.7rem;height:.7rem;background:var(--orange);tran
 .fcard .fstatus:not(.ok):not(.err){color:#a6b3a9;font-size:.9rem}
 .fcard .fstatus:empty{min-height:0;margin-top:-.9rem}
 @media (max-width:600px){.fcard{padding:1.1rem}.fcard select{padding-left:.85rem;padding-right:.5rem;font-size:.95rem}}
+/* ---- Deadlines calendar ---- */
+#calendar{--c-gst:#2e8b2a;--c-tds:#d9772b;--c-it:#2f74b5;--c-roc:#8a55b0;--c-pf:#1f8f8f;--c-bk:#7d8a82;--c-my:#c2415d}
+.cal-tools{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center;justify-content:space-between;margin:1.5rem 0 .9rem}
+.cal-nav{display:flex;align-items:center;gap:.5rem}
+.cal-nav h3{margin:0 .4rem;min-width:11ch;text-align:center;font-size:1.35rem}
+.cal-btn{font:inherit;font-size:.9rem;background:var(--surface);color:var(--ink);border:1px solid var(--ink);border-radius:4px;padding:.4rem .8rem;cursor:pointer}
+.cal-btn:hover:not(:disabled){background:var(--ink);color:var(--paper)}
+.cal-btn:disabled{opacity:.4;cursor:not-allowed}
+.cal-filters{display:flex;flex-wrap:wrap;gap:.4rem}
+.cal-filters button{font:inherit;font-size:.85rem;display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:99px;padding:.3rem .8rem;cursor:pointer}
+.cal-filters button[aria-pressed="false"]{opacity:.5;text-decoration:line-through}
+.sw{width:.7rem;height:.7rem;border-radius:50%;display:inline-block;flex:none;background:var(--cc,var(--c-bk))}
+.cal-layout{display:grid;gap:1.25rem;grid-template-columns:1.7fr 1fr;align-items:start}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--surface)}
+.cal-grid .dow{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;text-align:center;padding:.5rem 0;color:var(--muted);border-bottom:1px solid var(--rule);background:var(--paper)}
+.cal-grid .blank{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper);opacity:.5;min-height:5.6rem}
+.cal-day{font:inherit;text-align:left;color:var(--ink);background:transparent;border:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);min-height:5.6rem;padding:.35rem .4rem;cursor:pointer;display:flex;flex-direction:column;gap:.2rem;min-width:0}
+.cal-day:hover{background:var(--paper)}
+.cal-day.we{background:color-mix(in srgb,var(--paper) 60%,transparent)}
+.cal-day .n{font-size:.85rem;font-weight:600;line-height:1}
+.cal-day.today .n{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--ink);color:var(--paper);margin:-.2rem 0 0 -.2rem}
+.cal-day[aria-pressed="true"]{outline:3px solid var(--amber);outline-offset:-3px;background:var(--paper)}
+.cal-day .cchips{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cal-day .cchip{font-size:.68rem;line-height:1.25;padding:1px 4px;border-left:3px solid var(--cc);background:color-mix(in srgb,var(--cc) 14%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:0 2px 2px 0}
+.cal-day .more{font-size:.68rem;color:var(--muted)}
+.cal-day .dots{display:none;gap:3px;flex-wrap:wrap}
+.cal-day .dots i{width:.5rem;height:.5rem;border-radius:50%;background:var(--cc)}
+.cal-side{display:grid;gap:1rem}
+.cal-side .card{padding:1.2rem}
+.cal-side h3{font-size:1.1rem}
+.ev-list{list-style:none;margin:.7rem 0 0;padding:0;display:grid;gap:.55rem}
+.ev-list li{border-left:4px solid var(--cc);padding:.1rem 0 .1rem .65rem}
+.ev-list .t{font-weight:600;font-size:.95rem;line-height:1.35;color:var(--ink)}
+.ev-list .m{font-size:.82rem;color:var(--muted);line-height:1.4}
+.ev-list .tag{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.03em}
+.ev-list .x{font:inherit;font-size:.8rem;background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;padding:0;margin-left:.5rem}
+.cal-empty{color:var(--muted);margin:.7rem 0 0;font-size:.95rem}
+.cal-add{display:grid;gap:.6rem}
+.cal-add label{font-size:.88rem}
+.cal-add input,.cal-add select{padding:.5rem}
+.cal-month{margin-top:1.25rem}
+.cal-month .ev-list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.75rem 1.5rem}
+.cal-month .d{font-family:var(--mono);font-size:.78rem;color:var(--link);font-weight:500}
+.cal-foot{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-top:1rem}
+@media (max-width:860px){.cal-layout{grid-template-columns:1fr}}
+@media (max-width:700px){.cal-day{min-height:3.6rem;align-items:center;padding:.3rem .1rem}.cal-day .cchips,.cal-day .more{display:none}.cal-day .dots{display:flex;justify-content:center}.cal-grid .blank{min-height:3.6rem}.cal-nav h3{min-width:9ch;font-size:1.15rem}}
+.cal-src{display:flex;flex-wrap:wrap;gap:.35rem 1rem;align-items:baseline;margin:.25rem 0 0;font-size:.88rem;color:var(--muted)}
+.cal-src a{color:var(--link)}
+.ev-list .upd{display:inline-block;margin-right:.35rem;padding:0 .4rem;border-radius:3px;background:var(--amber);color:#192024;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.ev-list .m a{color:var(--link)}
 </style>
 </head>
 <body>
@@ -544,6 +594,42 @@ h2.tag::before{content:"";width:.7rem;height:.7rem;background:var(--orange);tran
   </div>
 
   <p class="small cdisc">Estimates only, based on rates in force for FY 2025-26 and FY 2026-27. Section numbers follow the Income-tax Act, 1961 (the Income-tax Act, 2025 applies from 1 April 2026 with new numbering). Please confirm with a professional before filing.</p>
+</div></section>
+
+<section id="calendar"><div class="wrap">
+  <p class="eyebrow">Never miss a date</p>
+  <h2>Business and financial deadlines calendar</h2>
+  <p>Key GST, TDS, income tax, company and PF/ESI dates in one place, based on the Income Tax Department’s tax calendar and other official sources. Tap a day to see what is due, filter by type, and add your own dates.</p>
+  <p class="cal-src"><span>Official calendars and portals:</span> <a href="https://www.incometaxindia.gov.in/tax-calendar" target="_blank" rel="noopener noreferrer">Income Tax Department</a> <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a> <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer">Ministry of Corporate Affairs</a> <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">EPFO</a></p>
+  <div class="cal-tools">
+    <div class="cal-nav">
+      <button type="button" class="cal-btn" id="calPrev" aria-label="Previous month">&larr;</button>
+      <h3 id="calTitle" aria-live="polite"></h3>
+      <button type="button" class="cal-btn" id="calNext" aria-label="Next month">&rarr;</button>
+      <button type="button" class="cal-btn" id="calToday">Today</button>
+    </div>
+    <div class="cal-filters" id="calFilters" role="group" aria-label="Filter by type"></div>
+  </div>
+  <div class="cal-layout">
+    <div class="cal-grid" id="calGrid" role="group" aria-label="Calendar days"></div>
+    <div class="cal-side">
+      <div class="card"><h3 id="calSelTitle">Select a day</h3><ul class="ev-list" id="calSel"></ul></div>
+      <div class="card">
+        <h3>Add your own date</h3>
+        <form class="cal-add" id="calAdd">
+          <label>What is due<input id="caT" required maxlength="80" placeholder="e.g. Quarterly board meeting"></label>
+          <label>Date<input id="caD" type="date" required></label>
+          <button class="btn" type="submit" style="padding:.6rem 1rem;font-size:.95rem">Add to calendar</button>
+        </form>
+        <p class="cal-empty" style="font-size:.82rem">Saved in this browser only.</p>
+      </div>
+    </div>
+  </div>
+  <div class="cal-month">
+    <div class="cal-foot"><h3 id="calListTitle" style="margin:0">Due this month</h3><button type="button" class="cal-btn" id="calIcs">Download this month (.ics)</button></div>
+    <ul class="ev-list" id="calList"></ul>
+  </div>
+  <p class="small cdisc"><span id="calReviewed"></span> Dates follow the standard statutory due dates (Income-tax Act, 2025 from Tax Year 2026-27; GST, Companies Act and EPF/ESI as notified). Governments often extend deadlines, and dates falling on a Sunday or holiday are not shifted here. Company filing dates assume an AGM on 30 September. GSTR-3B for quarterly filers is shown for category X states (including Kerala); other states file on the 24th. Please confirm with the official source before you file or pay.</p>
 </div></section>
 
 <section id="insights"><div class="wrap">
@@ -1028,5 +1114,201 @@ var FORMSPREE_URL = "";                      /* OR paste your Formspree link, e.
   kick();
 })();
 </script>
+<script>
+(function(){
+  var CATS={gst:['GST','--c-gst'],tds:['TDS / TCS','--c-tds'],it:['Income tax','--c-it'],roc:['Companies / LLP','--c-roc'],pf:['PF / ESI','--c-pf'],bk:['Bookkeeping','--c-bk'],my:['My dates','--c-my']};
+  var SRC={gst:['GST portal','https://www.gst.gov.in/'],tds:['Income Tax Department','https://www.incometaxindia.gov.in/tax-calendar'],it:['Income Tax Department','https://www.incometaxindia.gov.in/tax-calendar'],roc:['Ministry of Corporate Affairs','https://www.mca.gov.in/'],pf:['EPFO','https://www.epfindia.gov.in/']};
+  var REVIEWED='2026-12-03',changes={moved:[],added:[]};
+  var Q=[1,4,7,10],NQ=[2,3,5,6,8,9,11,12];
+  /* d: day of month, or 'L' for last day. m: months (omit = every month). */
+  var R=[
+   {t:'GSTR-7 (GST TDS) and GSTR-8 (e-commerce TCS)',c:'gst',d:10,n:'For the previous month.'},
+   {t:'GSTR-1, monthly filers',c:'gst',d:11,n:'Outward supplies for the previous month.'},
+   {t:'GSTR-6 (Input Service Distributors)',c:'gst',d:13},
+   {t:'GSTR-1, quarterly filers (QRMP)',c:'gst',d:13,m:Q,n:'Return for the previous quarter.'},
+   {t:'IFF, quarterly filers (QRMP)',c:'gst',d:13,m:NQ,n:'Optional invoice furnishing facility for the previous month.'},
+   {t:'CMP-08, composition dealers',c:'gst',d:18,m:Q,n:'Quarterly tax payment statement.'},
+   {t:'GSTR-3B, monthly filers',c:'gst',d:20,n:'Summary return and tax payment for the previous month.'},
+   {t:'GSTR-3B, quarterly filers (QRMP)',c:'gst',d:22,m:Q,n:'Category X states incl. Kerala. Other states: 24th.'},
+   {t:'PMT-06 tax payment, quarterly filers (QRMP)',c:'gst',d:25,m:NQ,n:'Monthly payment for the first two months of the quarter.'},
+   {t:'GSTR-4, composition dealers',c:'gst',d:30,m:[4],n:'Annual return for the previous financial year.'},
+   {t:'GSTR-9 and GSTR-9C, annual return',c:'gst',d:31,m:[12],n:'For the previous financial year (reconciliation statement where applicable).'},
+
+   {t:'Deposit TDS and TCS for the previous month',c:'tds',d:7,m:[1,2,3,5,6,7,8,9,10,11,12],n:'Non-government deductors.'},
+   {t:'Deposit TDS for March',c:'tds',d:30,m:[4],n:'March deductions by non-government deductors.'},
+   {t:'TDS challan-cum-statement for property, rent and similar payments',c:'tds',d:30,n:'Form 141 (earlier 26QB, 26QC, 26QD, 26QE). Due 30 days from the end of the month of deduction.'},
+   {t:'Quarterly TCS return',c:'tds',d:15,m:[1,5,7,10],n:'For the quarter ended the previous month.'},
+   {t:'Quarterly TDS return',c:'tds',d:31,m:[1,5,7,10],n:'For the quarter ended the previous month.'},
+   {t:'TDS certificates for non-salary payments',c:'tds',d:15,m:[2,6,8,11],n:'15 days after the quarterly return due date.'},
+   {t:'Salary TDS certificate for the year',c:'tds',d:15,m:[6],n:'To employees, for the previous financial year.'},
+
+   {t:'Advance tax, 1st instalment (15%)',c:'it',d:15,m:[6],n:'Cumulative 15% of the year’s tax.'},
+   {t:'Advance tax, 2nd instalment (45%)',c:'it',d:15,m:[9],n:'Cumulative 45%.'},
+   {t:'Advance tax, 3rd instalment (75%)',c:'it',d:15,m:[12],n:'Cumulative 75%.'},
+   {t:'Advance tax, final instalment (100%)',c:'it',d:15,m:[3],n:'Cumulative 100%. Presumptive-scheme taxpayers pay the full amount by this date.'},
+   {t:'Statement of donations received (trusts)',c:'it',d:31,m:[5],n:'Form 10BD under the 1961 Act, for the previous financial year.'},
+   {t:'Income tax return, individuals filing ITR-1 or ITR-2',c:'it',d:31,m:[7],n:'Non-audit cases.'},
+   {t:'Income tax return, non-audit business and professional income',c:'it',d:31,m:[8],from:2026,n:'ITR-3 to ITR-7 where no tax audit is needed (new from AY 2026-27).'},
+   {t:'Tax audit report',c:'it',d:30,m:[9],n:'For businesses and professionals needing a tax audit.'},
+   {t:'Income tax return, audit cases',c:'it',d:31,m:[10]},
+   {t:'Belated or revised return for AY 2026-27',c:'it',d:31,m:[12],only:2026,n:'Last date under the 1961 Act, before assessment is completed.'},
+
+   {t:'MSME-1, half-yearly return (Oct to Mar)',c:'roc',d:30,m:[4]},
+   {t:'LLP Form 11, annual return',c:'roc',d:30,m:[5]},
+   {t:'DPT-3, return of deposits',c:'roc',d:30,m:[6]},
+   {t:'AGM, last date for March year-end companies',c:'roc',d:30,m:[9]},
+   {t:'DIR-3 KYC for directors',c:'roc',d:30,m:[9]},
+   {t:'ADT-1, auditor appointment',c:'roc',d:15,m:[10],n:'Within 15 days of the AGM (assumes AGM on 30 Sep).'},
+   {t:'MSME-1, half-yearly return (Apr to Sep)',c:'roc',d:31,m:[10]},
+   {t:'AOC-4, financial statements',c:'roc',d:30,m:[10],n:'Within 30 days of the AGM (assumes AGM on 30 Sep).'},
+   {t:'LLP Form 8, statement of account and solvency',c:'roc',d:30,m:[10]},
+   {t:'MGT-7 or MGT-7A, annual return',c:'roc',d:29,m:[11],n:'Within 60 days of the AGM (assumes AGM on 30 Sep).'},
+
+   {t:'EPF contribution and ECR',c:'pf',d:15,n:'For the previous month.'},
+   {t:'ESI contribution',c:'pf',d:15,n:'For the previous month.'},
+
+   {t:'Month-end close: reconcile bank, cards and ledgers',c:'bk',d:'L'},
+   {t:'Financial year-end: finalise books and tax-saving investments',c:'bk',d:31,m:[3],n:'Last day for 80C-type investments if you use the old regime.'}
+  ];
+  var MIN=[2026,0],MAX=[2027,11];
+  var $=function(i){return document.getElementById(i)};
+  var MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var custom=[],on={};Object.keys(CATS).forEach(function(k){on[k]=true});
+  try{var s=JSON.parse(localStorage.getItem('bc_cal_custom')||'[]');if(Array.isArray(s))custom=s.filter(function(x){return x&&typeof x.t==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.d)})}catch(e){}
+  function save(){try{localStorage.setItem('bc_cal_custom',JSON.stringify(custom))}catch(e){}}
+  function pad(n){return n<10?'0'+n:''+n}
+  function key(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d)}
+  function dim(y,m){return new Date(y,m+1,0).getDate()}
+  var now=new Date(),vy=now.getFullYear(),vm=now.getMonth();
+  if(vy*12+vm<MIN[0]*12+MIN[1]){vy=MIN[0];vm=MIN[1]}
+  if(vy*12+vm>MAX[0]*12+MAX[1]){vy=MAX[0];vm=MAX[1]}
+  var sel=(now.getFullYear()===vy&&now.getMonth()===vm)?now.getDate():1;
+  var todayKey=key(now.getFullYear(),now.getMonth(),now.getDate());
+  function ymd(s){var p=(s||'').split('-');return /^\d{4}-\d{2}-\d{2}$/.test(s)?[+p[0],+p[1]-1,+p[2]]:null}
+  function events(y,m){
+    var map={},last=dim(y,m),moved=changes.moved||[];
+    function add(d,e){(map[d]=map[d]||[]).push(e)}
+    function isMoved(title,d){return moved.some(function(x){var f=ymd(x.from);return x.title===title&&f&&f[0]===y&&f[1]===m&&f[2]===d})}
+    R.forEach(function(r){
+      if(r.m&&r.m.indexOf(m+1)<0)return;
+      if(r.from&&y<r.from)return;
+      if(r.only&&y!==r.only)return;
+      var d=r.d==='L'?last:r.d;if(d>last)return;
+      if(isMoved(r.t,d))return;
+      add(d,{t:r.t,c:r.c,n:r.n||''});
+    });
+    moved.forEach(function(x){
+      var t=ymd(x.to);if(!t||t[0]!==y||t[1]!==m)return;
+      var rule=R.filter(function(r){return r.t===x.title})[0];
+      add(t[2],{t:x.title,c:rule?rule.c:'it',n:rule&&rule.n?rule.n:'',u:x.note||'Date changed'+(x.from?' (was '+x.from.split('-').reverse().join('/')+')':'')});
+    });
+    (changes.added||[]).forEach(function(x){
+      var t=ymd(x.date);if(!t||t[0]!==y||t[1]!==m||!x.title)return;
+      add(t[2],{t:String(x.title),c:CATS[x.cat]?x.cat:'it',n:x.note?String(x.note):'',u:'New',link:/^https?:\/\//i.test(x.link||'')?x.link:''});
+    });
+    custom.forEach(function(x){var p=x.d.split('-');if(+p[0]===y&&+p[1]-1===m)add(+p[2],{t:x.t,c:'my',n:'',id:x.id})});
+    return map;
+  }
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  function tagOf(c){var a=el('span','tag',CATS[c][0]);return a}
+  function item(ev,y,m,d,showDate){
+    var li=el('li');li.style.setProperty('--cc','var('+CATS[ev.c][1]+')');
+    var t=el('div','t');
+    if(showDate){var dd=el('span','d',pad(d)+' '+MN[m].slice(0,3)+' '+DN[new Date(y,m,d).getDay()]+' · ');t.appendChild(dd)}
+    if(ev.u){t.appendChild(el('span','upd',ev.u==='New'?'New':'Updated'))}
+    t.appendChild(document.createTextNode(ev.t));li.appendChild(t);
+    var mt=el('div','m');mt.appendChild(tagOf(ev.c));if(ev.n)mt.appendChild(document.createTextNode(' · '+ev.n));
+    if(ev.u&&ev.u!=='New')mt.appendChild(document.createTextNode(' · '+ev.u));
+    var sr=ev.link?['Official notice',ev.link]:SRC[ev.c];
+    if(sr){mt.appendChild(document.createTextNode(' · Source: '));var sa=el('a',null,sr[0]);sa.href=sr[1];sa.target='_blank';sa.rel='noopener noreferrer';mt.appendChild(sa)}
+    if(ev.id){var x=el('button','x','Remove');x.type='button';x.addEventListener('click',function(){custom=custom.filter(function(c){return c.id!==ev.id});save();render()});mt.appendChild(x)}
+    li.appendChild(mt);return li;
+  }
+  function visible(list){return (list||[]).filter(function(e){return on[e.c]})}
+  function render(){
+    $('calTitle').textContent=MN[vm]+' '+vy;
+    $('calPrev').disabled=vy*12+vm<=MIN[0]*12+MIN[1];
+    $('calNext').disabled=vy*12+vm>=MAX[0]*12+MAX[1];
+    var ev=events(vy,vm),g=$('calGrid');g.textContent='';
+    DN.forEach(function(n){g.appendChild(el('div','dow',n))});
+    var first=new Date(vy,vm,1).getDay(),last=dim(vy,vm);
+    for(var i=0;i<first;i++)g.appendChild(el('div','blank'));
+    for(var d=1;d<=last;d++){(function(d){
+      var list=visible(ev[d]),b=el('button','cal-day');b.type='button';
+      var wd=new Date(vy,vm,d).getDay();if(wd===0||wd===6)b.classList.add('we');
+      if(key(vy,vm,d)===todayKey)b.classList.add('today');
+      b.setAttribute('aria-pressed',d===sel);
+      b.setAttribute('aria-label',d+' '+MN[vm]+', '+(list.length?list.length+(list.length>1?' deadlines':' deadline'):'no deadlines'));
+      b.appendChild(el('span','n',d));
+      var chips=el('div','cchips');
+      list.slice(0,2).forEach(function(e){var c=el('div','cchip',e.t);c.style.setProperty('--cc','var('+CATS[e.c][1]+')');chips.appendChild(c)});
+      b.appendChild(chips);
+      if(list.length>2)b.appendChild(el('div','more','+'+(list.length-2)+' more'));
+      var dots=el('div','dots');list.forEach(function(e){var i=el('i');i.style.setProperty('--cc','var('+CATS[e.c][1]+')');dots.appendChild(i)});b.appendChild(dots);
+      b.addEventListener('click',function(){sel=d;render();$('caD').value=key(vy,vm,d)});
+      g.appendChild(b);
+    })(d)}
+    /* selected day */
+    var sl=$('calSel');sl.textContent='';
+    $('calSelTitle').textContent=DN[new Date(vy,vm,sel).getDay()]+', '+sel+' '+MN[vm]+' '+vy;
+    var sv=visible(ev[sel]);
+    if(!sv.length){var li=el('li','cal-empty','Nothing due on this day.');li.style.borderLeft='0';sl.appendChild(li)}
+    sv.forEach(function(e){sl.appendChild(item(e,vy,vm,sel,false))});
+    /* month list */
+    var ml=$('calList');ml.textContent='';
+    $('calListTitle').textContent='Due in '+MN[vm]+' '+vy;
+    var days=Object.keys(ev).map(Number).sort(function(a,b){return a-b}),n=0;
+    days.forEach(function(d){visible(ev[d]).forEach(function(e){ml.appendChild(item(e,vy,vm,d,true));n++})});
+    if(!n){var l2=el('li','cal-empty','No deadlines match the selected filters.');l2.style.borderLeft='0';ml.appendChild(l2)}
+    $('calIcs').disabled=!n;
+  }
+  /* filters */
+  var fb=$('calFilters');
+  Object.keys(CATS).forEach(function(k){
+    var b=el('button');b.type='button';b.setAttribute('aria-pressed','true');
+    var sw=el('span','sw');sw.style.setProperty('--cc','var('+CATS[k][1]+')');b.appendChild(sw);b.appendChild(document.createTextNode(CATS[k][0]));
+    b.addEventListener('click',function(){on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);render()});fb.appendChild(b);
+  });
+  function go(delta){var t=vy*12+vm+delta;vy=Math.floor(t/12);vm=t%12;sel=1;render()}
+  $('calPrev').addEventListener('click',function(){go(-1)});
+  $('calNext').addEventListener('click',function(){go(1)});
+  $('calToday').addEventListener('click',function(){var n=new Date();vy=n.getFullYear();vm=n.getMonth();sel=n.getDate();
+    if(vy*12+vm<MIN[0]*12+MIN[1]){vy=MIN[0];vm=MIN[1];sel=1}if(vy*12+vm>MAX[0]*12+MAX[1]){vy=MAX[0];vm=MAX[1];sel=1}render()});
+  $('caD').value=key(vy,vm,sel);
+  $('calAdd').addEventListener('submit',function(e){
+    e.preventDefault();var t=$('caT').value.trim(),d=$('caD').value;if(!t||!d)return;
+    custom.push({id:'c'+Date.now()+Math.floor(Math.random()*1000),t:t,d:d});save();
+    var p=d.split('-');vy=+p[0];vm=+p[1]-1;sel=+p[2];
+    if(vy*12+vm<MIN[0]*12+MIN[1]||vy*12+vm>MAX[0]*12+MAX[1]){vy=MIN[0];vm=MIN[1];sel=1}
+    $('caT').value='';render();
+  });
+  /* .ics export */
+  function esc(s){return s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n')}
+  $('calIcs').addEventListener('click',function(){
+    var ev=events(vy,vm),L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//BALANCE.CO//Deadlines//EN','CALSCALE:GREGORIAN'];
+    var st=now.getFullYear()+pad(now.getMonth()+1)+pad(now.getDate())+'T000000Z',i=0;
+    Object.keys(ev).map(Number).sort(function(a,b){return a-b}).forEach(function(d){
+      var d1=new Date(vy,vm,d+1),ds=vy+pad(vm+1)+pad(d),de=d1.getFullYear()+pad(d1.getMonth()+1)+pad(d1.getDate());
+      visible(ev[d]).forEach(function(e){i++;
+        L.push('BEGIN:VEVENT','UID:'+ds+'-'+i+'@balanceco.com','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+ds,'DTEND;VALUE=DATE:'+de,
+          'SUMMARY:'+esc(e.t+' ['+CATS[e.c][0]+']'),'DESCRIPTION:'+esc((e.u&&e.u!=='New'?e.u+'. ':'')+(e.n?e.n+'. ':'')+'Confirm the date with the official source before you file or pay.'),'END:VEVENT')});
+    });
+    L.push('END:VCALENDAR');
+    var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));
+    a.download='balanceco-deadlines-'+vy+'-'+pad(vm+1)+'.ics';document.body.appendChild(a);a.click();a.remove();
+  });
+  function showReviewed(d){var p=ymd(d);$('calReviewed').textContent=p?'Dates last reviewed on '+p[2]+' '+MN[p[1]].slice(0,3)+' '+p[0]+'.':''}
+  showReviewed(REVIEWED);
+  render();
+  if(window.fetch)fetch('deadlines.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    if(!j||typeof j!=='object')return;
+    changes={moved:Array.isArray(j.moved)?j.moved:[],added:Array.isArray(j.added)?j.added:[]};
+    if(j.reviewed)showReviewed(j.reviewed);
+    render();
+  }).catch(function(){});
+})();
+</script>
+
 </body>
 </html>
