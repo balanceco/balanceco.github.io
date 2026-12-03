@@ -1,0 +1,34 @@
+{
+  "max_per_feed": 10,
+  "max_total": 40,
+  "feeds": [
+    {
+      "name": "Pulse by Zerodha",
+      "url": "https://pulse.zerodha.com/",
+      "type": "pulse",
+      "max": 12,
+      "include_url_contains": [
+        "/markets",
+        "/economy",
+        "/personal-finance",
+        "/companies",
+        "/finance",
+        "/industry",
+        "/business",
+        "finshots.in"
+      ]
+    },
+    {
+      "name": "TaxGuru",
+      "url": "https://taxguru.in/feed/"
+    },
+    {
+      "name": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/rss/latestnews.xml"
+    },
+    {
+      "name": "Investing.com India",
+      "url": "https://in.investing.com/rss/news.rss"
+    }
+  ]
+}
