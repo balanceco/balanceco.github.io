@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BALANCE.CO | Accounting, Bookkeeping, Tax and Audit Services</title>
-<meta name="description" content="BALANCE.CO provides accounting, bookkeeping, tax filing, audit and advisory services for businesses and individuals. Contact us today.">
+<title>BALANCE.CO | Accounting, Bookkeeping, Tax and Consultancy Services</title>
+<meta name="description" content="BALANCE.CO provides accounting, bookkeeping, tax filing and consultancy services for businesses and individuals. Contact us today.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;700&family=JetBrains+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&family=Spectral:wght@500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"BALANCE.CO","telephone":"+910000000000","email":"helpbalanceco@gmail.com","description":"Accounting, bookkeeping, tax, audit and advisory services."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AccountingService","name":"BALANCE.CO","telephone":"+917356898565","email":"helpbalanceco@gmail.com","description":"Accounting, bookkeeping, tax and consultancy services."}</script>
 <style>
 :root{
   --paper:#eef1ea; --surface:#f8faf5; --ink:#263035; --muted:#4d5b60;
@@ -235,11 +235,12 @@ h2.tag::before{content:"";width:.7rem;height:.7rem;background:var(--orange);tran
 .panel .sub.chat{margin-top:1.6rem;margin-bottom:0}
 .panel .cta-wa{margin-top:.8rem;border-radius:10px}
 .fcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:1.9rem;gap:.9rem}
-.fcard input,.fcard select{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#e6ece4;padding:.85rem 1rem}
+.fcard input,.fcard select,.fcard textarea{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:10px;color:#e6ece4;padding:.85rem 1rem}
 .fcard ::placeholder{color:#a6b3a9;opacity:1}
 .fcard select:has(option[value=""]:checked){color:#a6b3a9}
 .fcard select option{color:#263035;background:#f8faf5}
-.fcard input:focus-visible,.fcard select:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fcard input:focus-visible,.fcard select:focus-visible,.fcard textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fcard textarea{font:inherit;min-height:6.5rem;resize:vertical;width:100%;box-sizing:border-box}
 .fcard .btn{width:100%;border-radius:10px;padding:.95rem 1.2rem}
 .band .fcard .btn{background:#e7a23a;border-color:#e7a23a;color:#192024;font-weight:700}
 .band .fcard .btn:hover{background:#efb256;border-color:#efb256}
@@ -593,6 +594,7 @@ h2.tag::before{content:"";width:.7rem;height:.7rem;background:var(--orange);tran
         <option>Catching up on overdue books</option>
         <option>Something else</option>
       </select>
+      <textarea name="message" rows="4" maxlength="1000" placeholder="Your message or enquiry (optional)" aria-label="Your message or enquiry (optional)"></textarea>
       <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <button class="btn" type="submit" id="fBtn">Request a callback</button>
       <p class="fstatus" id="fStatus" role="status" aria-live="polite"></p>
@@ -621,12 +623,12 @@ var FORMSPREE_URL = "";                      /* OR paste your Formspree link, e.
   var form=document.getElementById("f"),btn=document.getElementById("fBtn"),st=document.getElementById("fStatus"),wa=document.getElementById("waBtn");
   function say(t,c){st.textContent=t;st.className="fstatus"+(c?" "+c:"")}
   function waLink(){
-    var n=form.elements.name.value.trim(),m=form.elements.service.value;
-    var t="Hello BALANCE.CO, I would like to enquire about your services."+(n?"\nName: "+n:"")+(m?"\nI need help with: "+m:"");
+    var n=form.elements.name.value.trim(),m=form.elements.service.value,q=form.elements.message.value.trim().slice(0,500);
+    var t="Hello BALANCE.CO, I would like to enquire about your services."+(n?"\nName: "+n:"")+(m?"\nI need help with: "+m:"")+(q?"\nMessage: "+q:"");
     return "https://wa.me/"+WHATSAPP_NUMBER.replace(/\D/g,"")+"?text="+encodeURIComponent(t);
   }
   wa.addEventListener("click",function(e){e.preventDefault();window.open(waLink(),"_blank","noopener")});
-  function msg(d){var l=[];if(d.get("service"))l.push("Needs help with: "+d.get("service"));if(d.get("email"))l.push("Email: "+d.get("email"));return l.join("\n")}
+  function msg(d){var l=[];if(d.get("service"))l.push("Needs help with: "+d.get("service"));if(d.get("email"))l.push("Email: "+d.get("email"));if((d.get("message")||"").trim())l.push("Message: "+d.get("message").trim());return l.join("\n")}
   function mailFallback(d){
     var body="Name: "+d.get("name")+"\nPhone: "+d.get("phone")+"\n\n"+msg(d);
     location.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Website enquiry")+"&body="+encodeURIComponent(body);
