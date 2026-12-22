@@ -1,87 +1,227 @@
 {
-  "updated": "2026-12-22T12:32Z",
+  "updated": "2026-12-22T15:33Z",
   "items": [
     {
-      "title": "India's debt structure cushions economy against global shocks: MoS Finance",
-      "link": "https://www.business-standard.com/finance/news/india-s-debt-structure-cushions-economy-against-global-shocks-mos-finance-126122200871_1.html",
-      "source": "Business Standard",
-      "feed": "Pulse by Zerodha",
+      "title": "Riskified stock hits 52-week high at $11.17",
+      "link": "https://in.investing.com/news/stock-market-news/riskified-stock-hits-52week-high-at-1117-93CH-5770109",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
       "date": "2026-12-22"
     },
     {
-      "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms",
+      "title": "Relay Therapeutics stock hits 52-week high at $25.49",
+      "link": "https://in.investing.com/news/stock-market-news/relay-therapeutics-stock-hits-52week-high-at-2549-93CH-5770106",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 144 Archer Aviation Inc. For: 22 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-144-archer-aviation-inc-for-22-december-93CH-5770103",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 4 Ciena Corp: Dino DiPerna (EVP & Chief R&D Officer) For: 20 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-4-ciena-corp-dino-diperna-evp--chief-rd-officer-for-20-december-93CH-5770100",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 4 Ciena Corp: Marc D. Graff (EVP & Chief Financial Officer) For: 20 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-4-ciena-corp-marc-d-graff-evp--chief-financial-officer-for-20-december-93CH-5770105",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 144 Fervo Energy Co For: 22 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-144-fervo-energy-co-for-22-december-93CH-5770102",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 4 Ciena Corp: Grant Hoffman (EVP & Chief Supply Officer) For: 20 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-4-ciena-corp-grant-hoffman-evp--chief-supply-officer-for-20-december-93CH-5770101",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 4 EOG Resources: Jeffrey R. Leitzell (EVP & COO) For: 18 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-4-eog-resources-jeffrey-r-leitzell-evp--coo-for-18-december-93CH-5770104",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 8K Federal Home Loan Bank of Pittsburgh For: 22 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-8k-federal-home-loan-bank-of-pittsburgh-for-22-december-93CH-5770099",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Form 8K Galaxy Digital Inc For: 22 December",
+      "link": "https://in.investing.com/news/stock-market-news/form-8k-galaxy-digital-inc-for-22-december-93CH-5770098",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
       "source": "Economic Times",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Stock markets fall for second day amid rising crude oil prices; Sensex drops 446 points",
-      "link": "https://www.thehindu.com/business/Industry/stock-markets-fall-for-second-day-amid-rising-crude-oil-prices-sensex-drops-446-points/article71844703.ece",
+      "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
+      "source": "Economic Times",
+      "feed": "Pulse by Zerodha",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "IRDAI imposes ₹3 cr penalty on Bajaj General Insurance",
+      "link": "https://www.thehindu.com/business/Industry/irdai-imposes-3-cr-penalty-on-bajaj-general-insurance/article71845613.ece",
       "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Infosys, NHAI, gaming firms among 10 named in tax irregularities: Govt data",
-      "link": "https://www.business-standard.com/finance/news/infosys-nhai-gaming-firms-among-10-named-in-tax-irregularities-govt-data-126122200812_1.html",
-      "source": "Business Standard",
-      "feed": "Pulse by Zerodha",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Rupee logs fifth straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
-      "link": "https://www.thehindu.com/business/Industry/rupee-logs-fifth-straight-session-of-loss-slips-39-paise-to-9279-as-brent-spikes-firm-dollar-weighs/article71844646.ece",
+      "title": "India must move beyond IT services to own AI products, IP: NASSCOM chief",
+      "link": "https://www.thehindu.com/business/Industry/india-must-move-beyond-it-services-to-own-ai-products-ip-nasscom-chief/article71842395.ece",
       "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Azim Premji gets Indira Gandhi Prize for Peace 2026",
-      "link": "https://www.thehindu.com/business/azim-premji-gets-indira-gandhi-prize-for-peace-2026/article71844665.ece",
-      "source": "The Hindu Business",
-      "feed": "Pulse by Zerodha",
+      "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Rural Co-operative Banks",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-rural-operative-banks.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-22"
     },
     {
-      "title": "ICICI Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-      "link": "https://www.ndtvprofit.com/markets/icici-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12498866",
+      "title": "Fema / RBI | RBI NBFC Governance Second Amendment Directions, 2026: Revised Risk, Compliance and Internal Audit Framework",
+      "link": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "link": "https://taxguru.in/rbi/rbi-asset-reconstruction-companies-amendment-directions-2026-2.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI Strengthens Compliance and Internal Audit Framework for Credit Information Companies",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026",
+      "link": "https://taxguru.in/rbi/rbi-urban-operative-banks-governance-amendment-directions-2026.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI All India Financial Institutions (Miscellaneous) Amendment Directions, 2026",
+      "link": "https://taxguru.in/rbi/rbi-india-financial-institutions-miscellaneous-amendment-directions-2026.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Regional Rural Banks",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-regional-rural-banks.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Local Area Banks",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-local-area-banks.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI Strengthens Payments Banks’ Risk Management, Compliance and Internal Audit Framework",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "SME Stocks Can Now Be Bought One Share At A Time: SEBI Scraps Lot-Based Trading",
+      "link": "https://www.ndtvprofit.com/business/sme-stocks-can-now-be-bought-one-share-at-a-time-sebi-scraps-lot-based-trading-12499823",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Strong But Smooth? United Breweries Takes Its New Kingfisher Variant To Meghalaya",
-      "link": "https://www.ndtvprofit.com/business/strong-but-smooth-united-breweries-takes-its-new-kingfisher-variant-to-meghalaya-12498910",
+      "title": "SEBI Caps Tenure Of NSE, BSE Bosses: 5 Years Per Term, 12 Years In Total",
+      "link": "https://www.ndtvprofit.com/business/sebi-caps-tenure-of-nse-bse-bosses-5-years-per-term-12-years-in-total-12499727",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex, Nifty Extend Losing Streak; Media, Auto Stocks Drag",
-      "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-futures-options-fno-it-defence-check-key-levels-major-moves-market-breadth-and-more-12497181",
+      "title": "SEBI Overhauls SME IPO Rules: Rs 1 Lakh Minimum Bid, No Mandatory Underwriting",
+      "link": "https://www.ndtvprofit.com/markets/sebi-approves-revised-sme-ipo-framework-minimum-retail-application-halved-to-rs-1-lakh-12499578",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Angel Ones Shares Crack 5% Amid Talks Of Promoter Paring Rs 1,400-Crore Stake",
-      "link": "https://www.ndtvprofit.com/markets/angel-ones-shares-crack-5-amid-talks-of-promoter-paring-rs-1-400-crore-stake-12498762",
+      "title": "SEBI Scraps Extra Disclosure Rules For Foreign Investors: What Changes For FPIs",
+      "link": "https://www.ndtvprofit.com/markets/sebi-scraps-extra-disclosure-rules-for-foreign-investors-what-changes-for-fpis-12499670",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Nvidia’s China Trouble Is Intel’s $20 Bn Opportunity: ByteDance, Alibaba, Tencent Line Up For AI Chips",
-      "link": "https://www.ndtvprofit.com/business/nvidia-s-china-trouble-is-intel-s-20-bn-opportunity-bytedance-alibaba-tencent-line-up-for-ai-chips-12498739",
+      "title": "Dr Reddy's Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+      "link": "https://www.ndtvprofit.com/markets/dr-reddys-laboratories-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12499571",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     },
     {
-      "title": "Scaler plans ₹3,000 crore investment to build AI education ecosystem",
-      "link": "https://www.business-standard.com/companies/news/scaler-rs-3000-crore-investment-ai-education-ecosystem-bengaluru-campus-126122200731_1.html",
-      "source": "Business Standard",
+      "title": "US Stock Market live: US stock futures fall as chip export-control bill revives AI trade concerns",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yield",
+      "source": "Economic Times",
+      "feed": "Pulse by Zerodha",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Fema / RBI | RBI Strengthens Small Finance Banks’ Risk Management, Compliance and Internal Audit Framework",
+      "link": "https://taxguru.in/rbi/rbi-strengthens-small-finance-banks-risk-management-compliance-internal-audit-framework.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "'Not Fair To Presuppose': SEBI On Fund Managers' Personal Stakes In Sagar Defence IPO",
+      "link": "https://www.ndtvprofit.com/markets/sagar-defence-ipo-row-sebi-flags-mutual-fund-norms-to-review-conflict-of-interest-reports-12499712",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Gulf, Israel, Latin America, Africa: The 10 Trade Deals India Is Negotiating Next",
+      "link": "https://www.ndtvprofit.com/economy/gulf-israel-latin-america-africa-the-10-trade-deals-india-is-negotiating-next-12499607",
+      "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-22"
     }
