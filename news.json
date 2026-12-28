@@ -1,158 +1,228 @@
 {
-  "updated": "2026-12-28T06:48Z",
+  "updated": "2026-12-28T09:45Z",
   "items": [
     {
-      "title": "SpiceJet admits filing delays, explains ₹150 crore shift in issue proceeds",
-      "link": "https://www.business-standard.com/companies/news/spicejet-regulatory-filing-delays-150-crore-fund-reallocation-bse-126122800287_1.html",
-      "source": "Business Standard",
-      "feed": "Pulse by Zerodha",
+      "title": "Indonesia shares lower at close of trade; Jakarta Stock Exchange Composite down 0.30%",
+      "link": "https://in.investing.com/news/stock-market-news/indonesia-shares-lower-at-close-of-trade-jakarta-stock-exchange-composite-down-030-5773275",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
       "date": "2026-12-28"
     },
     {
-      "title": "Stock Market LIVE: Sensex gains 100 pts, Nifty around 25,350; auto, private bank shares lead",
+      "title": "Israel’s central bank governor to resign in March",
+      "link": "https://in.investing.com/news/stock-market-news/israels-central-bank-governor-to-resign-in-march-93CH-5773274",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "China’s banks to boost cybersecurity budgets for 2027 amid AI threats - report",
+      "link": "https://in.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5773273",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite",
+      "link": "https://in.investing.com/news/cryptocurrency-news/bitcoin-falls-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5773271",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "AI jitters, Trump escalates China chip curbs - What’s moving markets",
+      "link": "https://in.investing.com/news/economy-news/ai-jitters-trump-escalates-china-chip-curbs--whats-moving-markets-5773270",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Income Tax | Same DVO Valuation Should Apply to Co-Owners Under Section 50C: ITAT Ahmedabad",
+      "link": "https://taxguru.in/income-tax/dvo-valuation-apply-owners-section-50c-itat-ahmedabad.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Prysmian to buy TKH Group’s optical fiber business for 225 million euros",
+      "link": "https://in.investing.com/news/stock-market-news/prysmian-to-buy-tkh-groups-optical-fiber-business-for-225-million-euros-5773269",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Stock Market LIVE: Sensex moves in narrow range, up 200 pts, Nifty around 25,300",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
       "source": "Business Standard",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Sumitomo Mitsui stock rating reiterated by UBS on YES BANK stake plan",
-      "link": "https://in.investing.com/news/stock-market-news/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5773255",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "SpiceJet in talks with investors, no shutdown plans: CMD Ajay Singh",
+      "link": "https://www.business-standard.com/companies/news/spicejet-in-talks-with-investors-no-shutdown-plans-cmd-ajay-singh-126122800431_1.html",
+      "source": "Business Standard",
+      "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Cyient DLM Share Price Hits 20% Lower Circuit After FY27 Revenue Growth, Profitability Guidance Cut",
-      "link": "https://www.ndtvprofit.com/markets/cyient-dlm-share-price-hits-20-lower-circuit-after-fy27-revenue-growth-profitability-guidance-cut-12520265",
+      "title": "Income Tax | AY 2015-16 Reassessment Notices from 1 April 2021 Time-Barred Even Above Rs.50 Lakh: ITAT Mumbai",
+      "link": "https://taxguru.in/income-tax/ay-2015-16-reassessment-notices-1-april-2021-time-barred-rs-50-lakh-itat-mumbai.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Income Tax | Appellate Authorities Can Entertain Fresh Tax Claims Without Revised Return: Delhi HC",
+      "link": "https://taxguru.in/income-tax/appellate-authorities-entertain-fresh-tax-claims-without-revised-return-delhi-hc.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC",
+      "link": "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
+      "source": "Business Standard",
+      "feed": "Pulse by Zerodha",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Budget 2027: Fertiliser Subsidy Has Blown Past Estimates, What Farmers Need Next",
+      "link": "https://www.ndtvprofit.com/business/budget-2027-fertiliser-subsidy-has-blown-past-estimates-what-farmers-need-next-12520272",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Suzlon Energy Shares Jump 7% In Trade Today, But Remain 39% Down In 2026.; Here's What Investors Need To Know",
-      "link": "https://www.ndtvprofit.com/markets/suzlon-energy-share-price-today-jump-7-percent-in-trade-but-remain-39-percent-down-in-2026-heres-what-investors-need-to-know-renewable-energy-stock-mc-12520219",
+      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "link": "https://www.business-standard.com/industry/news/how-ai-and-silent-layoffs-reshaped-india-s-hiring-landscape-in-2026-126122800380_1.html",
+      "source": "Business Standard",
+      "feed": "Pulse by Zerodha",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "European shares edge up toward 1-month highs, bucking global tech slide",
+      "link": "https://in.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5773268",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Coinbase hit by Christmas Day hack via deposit bug, shares fall overnight",
+      "link": "https://in.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5773191",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Stock Market Today: Sensex In Green, Nifty Around 25,300; Adani Ports, Dr Reddy's, Sun Pharma Lead Gains",
+      "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-50-share-price-crude-oil-prices-gold-rate-today-silver-prices-fpi-28-december-2026-12519751",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "SpiceJet To Prioritise Salary Payments, In Talks With Investors; What Ajay Singh Told Employees Amid Ongoing Crisis",
-      "link": "https://www.ndtvprofit.com/business/spicejet-to-prioritise-salary-payments-in-talks-with-investors-what-ajay-singh-told-employees-amid-ongoing-crisis-12520189",
+      "title": "Time To Bet On Local Again? Nikhil Kamath Sees Amazon, Flipkart Losing Ground",
+      "link": "https://www.ndtvprofit.com/business/time-to-bet-on-local-again-nikhil-kamath-sees-amazon-flipkart-losing-ground-12520629",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Taiwan shares lower at close of trade; Taiwan Weighted down 0.34%",
-      "link": "https://in.investing.com/news/stock-market-news/taiwan-shares-lower-at-close-of-trade-taiwan-weighted-down-034-5773242",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Oswal Cables Vs Shriram Food Industry Vs Transline Technologies IPO Day 1: Check Subscription Status, Price Band And More",
-      "link": "https://www.ndtvprofit.com/markets/oswal-cables-vs-shriram-food-industry-vs-transline-technologies-ipo-day-1-check-subscription-status-price-band-and-more-12520183",
+      "title": "Kronox Promoter's Missed Vote Costs CEO, Two Other Executives Their Roles, Triggers Fresh Ballot",
+      "link": "https://www.ndtvprofit.com/markets/kronox-promoters-missed-vote-costs-ceo-two-other-executives-their-roles-triggers-fresh-ballot-12520540",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Year-end lull, oil risks curb India bond moves",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
-      "source": "Economic Times",
-      "feed": "Pulse by Zerodha",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "What If Having Children Could Also Bring Tax Relief? Here's What Indian Parents Get",
-      "link": "https://www.ndtvprofit.com/business/what-if-having-children-could-also-bring-tax-relief-heres-what-indian-parents-get-12519943",
+      "title": "HDFC Bank Merchant App Access Hit By Third-Party Service Glitch; Core Banking Unaffected",
+      "link": "https://www.ndtvprofit.com/business/hdfc-bank-merchant-app-access-hit-by-third-party-service-glitch-core-banking-unaffected-12520524",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
-      "source": "Economic Times",
-      "feed": "Pulse by Zerodha",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Gold And Silver Rate Live On December 28: Gold, Silver Prices Drop; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi, TN, UP And More",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-28-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12519389",
+      "title": "YES Bank Says No Impact From Acquisition Report, Board To Review Fundraising On Dec 30",
+      "link": "https://www.ndtvprofit.com/markets/yes-bank-issues-clarification-says-no-impact-from-acquisition-report-board-to-review-fundraising-on-december-30-acquisition-report-apans-sumitomo-mits-12520472",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Over 600% Return In Three Years: Why Did This Auto Parts Stock Hit A Fresh All-Time High Today?",
-      "link": "https://www.ndtvprofit.com/markets/lumax-auto-technologies-share-price-today-over-600-percent-return-in-three-years-why-did-this-auto-parts-stock-hit-a-fresh-all-time-high-today-12520119",
+      "title": "Dividend Alert: IRCTC Approves Rs 6 Per Share Payout; Check Record Date",
+      "link": "https://www.ndtvprofit.com/markets/dividend-alert-irctc-approves-rs-6-per-share-payout-check-record-date-12520503",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "Gold Rate Today In Lucknow & Agra On December 28: Check 24K, 22K And 18K Gold Prices In Uttar Pradesh Cities",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-lucknow-agra-on-december-28-check-24k-22k-and-18k-gold-prices-in-uttar-pradesh-cities-12519424",
-      "source": "NDTV Business",
+      "title": "Why is Dolphin Drilling stock climbing today?",
+      "link": "https://in.investing.com/news/stock-market-news/why-is-dolphin-drilling-stock-climbing-today-93CH-5773262",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Why is Sam Chun Dang Pharm stock rallying today?",
+      "link": "https://in.investing.com/news/stock-market-news/why-is-sam-chun-dang-pharm-stock-rallying-today-93CH-5773265",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
+      "link": "https://www.thehindu.com/business/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
+      "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
       "date": "2026-12-28"
     },
     {
-      "title": "OpenAI revenue growth slows as Q4 results miss targets, FT reports",
-      "link": "https://in.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5773241",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Corporate Law | 50% Wage Rule under New Labour Codes: Is Special Allowance Part of Wages?",
+      "link": "https://taxguru.in/corporate-law/50-percent-wage-rule-labour-codes-special-allowance-part-wages.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Jeera Declines As Favourable Winter Weather Supports Steady Rabi Sowing Prospects",
-      "link": "https://in.investing.com/news/commodities-news/jeera-declines-as-favourable-winter-weather-supports-steady-rabi-sowing-prospects-5773231",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Corporate Law | SEZ Unit Transfer: 5 Routes Compared – Share Sale, BTA, Rule 74A, Demerger and Exit",
+      "link": "https://taxguru.in/corporate-law/sez-unit-transfer-5-routes-compared-share-sale-bta-rule-74a-demerger-exit.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Turmeric Drops As Buyers Resist Elevated Spot Prices Amid Cautious Trading",
-      "link": "https://in.investing.com/news/commodities-news/turmeric-drops-as-buyers-resist-elevated-spot-prices-amid-cautious-trading-5773232",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Goods and Services Tax | Goods in Transit Under the CGST (Amendment) Bill, 2026: Section 129 After New Section 68",
+      "link": "https://taxguru.in/goods-and-service-tax/goods-transit-cgst-amendment-bill-2026-section-129-section-68.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Aluminium Falls As Market Braces For Potential Supply Surplus",
-      "link": "https://in.investing.com/news/commodities-news/aluminium-falls-as-market-braces-for-potential-supply-surplus-5773233",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Goods and Services Tax | GST Amendment Bills 2026: Detailed Section-Wise Analysis of CGST, IGST and UTGST Changes",
+      "link": "https://taxguru.in/goods-and-service-tax/gst-amendment-bills-2026-detailed-section-wise-analysis-cgst-igst-utgst.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Zinc Advances On Tight Ore Supply, While Weak Demand Caps Price Gains",
-      "link": "https://in.investing.com/news/commodities-news/zinc-advances-on-tight-ore-supply-while-weak-demand-caps-price-gains-5773234",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Goods and Services Tax | Omission of Section 122(2) of CGST Act: Impact on Past Penalties and Pending Appeals",
+      "link": "https://taxguru.in/goods-and-service-tax/omission-section-122-2-cgst-act-impact-penalties-pending-appeals.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Copper Gains As Anglo American Extends Suspension At Major Chilean Mine",
-      "link": "https://in.investing.com/news/commodities-news/copper-gains-as-anglo-american-extends-suspension-at-major-chilean-mine-5773235",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Goods and Services Tax | GST Confiscation of Excess Stock: Does Clause 32 of CGST Amendment Bill 2026 Expand Section 130?",
+      "link": "https://taxguru.in/goods-and-service-tax/gst-confiscation-excess-stock-clause-32-cgst-amendment-bill-2026-expand-section-130.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     },
     {
-      "title": "Natural Gas Declines On Ample Output And Softer Year-End Heating Demand",
-      "link": "https://in.investing.com/news/commodities-news/natural-gas-declines-on-ample-output-and-softer-yearend-heating-demand-5773236",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran",
-      "link": "https://in.investing.com/news/commodities-news/crude-oil-falls-as-trump-rules-out-immediate-military-action-against-iran-5773237",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
+      "title": "Goods and Services Tax | Third-Party Consideration under GST: Taxability, Valuation and Input Tax Credit",
+      "link": "https://taxguru.in/goods-and-service-tax/party-consideration-gst-taxability-valuation-input-tax-credit.html",
+      "source": "TaxGuru",
+      "feed": "TaxGuru",
       "date": "2026-12-28"
     }
   ]
