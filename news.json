@@ -1,53 +1,123 @@
 {
-  "updated": "2027-01-01T15:37Z",
+  "updated": "2027-01-01T18:22Z",
   "items": [
     {
-      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
-      "link": "https://in.investing.com/news/stock-market-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5778011",
+      "title": "TechCreate Group names Susan Lim as financial controller",
+      "link": "https://in.investing.com/news/stock-market-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5778015",
       "source": "Investing.com India",
       "feed": "Investing.com India",
       "date": "2027-01-01"
     },
     {
-      "title": "IRDAI proposes product, claim, grievance redressal reforms",
-      "link": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "link": "https://in.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5778014",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "India’s Coal Dispatches Jump 16.5% As Output Tops 111 MT In December: What It Means For Power Supply",
+      "link": "https://www.ndtvprofit.com/markets/india-s-coal-dispatches-jump-16-5-as-output-tops-111-mt-in-december-what-it-means-for-power-supply-12539472",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "RBI Steps Up Cyber Defences After Wave Of Bank Cyberattacks; Seeks ED-Level CTO, Dedicated CISO, AI Chief",
+      "link": "https://www.ndtvprofit.com/business/rbi-steps-up-cyber-defences-after-wave-of-bank-cyberattacks-seeks-ed-level-cto-dedicated-ciso-ai-chief-12539667",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+      "link": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
       "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
-      "title": "Relief For Foreign Investors: SEBI Lifts Purchase Freezes, Scraps Additional Disclosure Norms For FPIs",
-      "link": "https://www.ndtvprofit.com/markets/relief-for-foreign-investors-sebi-lifts-purchase-freezes-scraps-additional-disclosure-norms-for-fpis-12539139",
+      "title": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast",
+      "link": "https://www.ndtvprofit.com/markets/s-p-500-target-2027-wall-street-is-split-from-8-050-to-8-900-heres-every-major-forecast-12539647",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
-      "title": "India's forex kitty jumps $1.56 bn to $702.43 bn",
-      "link": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "link": "https://in.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5778013",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "RBI Imposes Rs 66 Lakh Penalty The Karnataka Bank For Non-Compliance On KYC Norms",
+      "link": "https://www.ndtvprofit.com/business/rbi-imposes-rs-66-lakh-penalty-the-karnataka-bank-for-non-compliance-on-kyc-norms-12539634",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "SEBI Convicts Prakash Ceramics, Prakash Fotran Softech, Common Director For Defualting Penalty Payments",
+      "link": "https://www.ndtvprofit.com/business/sebi-convicts-prakash-ceramics-prakash-fotran-softech-common-director-for-defualting-penalty-payments-12539601",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Indian Autos Log Record Sales In 2026: PV Sales Top 5 Million, Maruti's 27% Plunge Drags December Tally",
+      "link": "https://www.ndtvprofit.com/business/indias-car-sales-cross-record-five-million-mark-in-2026-marutis-27-december-plunge-drags-monthly-tally-12539580",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Jubilant Foodworks Shutters Dunkin' Outlets In India After Rights Expiry",
+      "link": "https://www.ndtvprofit.com/business/jubilant-foodworks-shutters-dunkin-outlets-in-india-after-rights-expiry-12539547",
+      "source": "NDTV Business",
+      "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Israel shares lower at close of trade; TA 35 down 0.09%",
+      "link": "https://in.investing.com/news/stock-market-news/israel-shares-lower-at-close-of-trade-ta-35-down-009-5778012",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+      "link": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
       "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
-      "title": "Who Is Reeny Ajith? RBI’s New Executive Director To Oversee Financial Market Operations",
-      "link": "https://www.ndtvprofit.com/business/who-is-reeny-ajith-rbi-s-new-executive-director-to-oversee-financial-market-operations-12538795",
+      "title": "Toyota Kirloskar Motor Reports 3.89 Lakh Unit Sales In 2026, December Dispatches Flat YoY",
+      "link": "https://www.ndtvprofit.com/business/toyota-kirloskar-motor-reports-3-89-lakh-unit-sales-in-2026-december-dispatches-flat-yoy-12539497",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
-      "title": "TVS Motor Total Dispatches Jump 27% To 6.10 Lakh Units In December, EV Sales Surge 83%",
-      "link": "https://www.ndtvprofit.com/business/tvs-motor-december-auto-sales-total-dispatches-jump-27-to-6-10-lakh-units-ev-sales-surge-83-12538936",
+      "title": "India's Forex Reserves Rise $1.56 Billion To $702.43 Billion In Week Ended December 25",
+      "link": "https://www.ndtvprofit.com/markets/indias-forex-reserves-rise-1-56-billion-to-702-43-billion-in-week-ended-december-25-12539466",
       "source": "NDTV Business",
       "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
-      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
-      "source": "Economic Times",
+      "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+      "link": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+      "source": "The Hindu Business",
       "feed": "Pulse by Zerodha",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "link": "https://in.investing.com/news/stock-market-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5778011",
+      "source": "Investing.com India",
+      "feed": "Investing.com India",
       "date": "2027-01-01"
     },
     {
@@ -65,52 +135,10 @@
       "date": "2027-01-01"
     },
     {
-      "title": "JSW Energy-GE Power Demerger Effective Jan 1, Record Date Fixed On Jan 15 : What Will Shareholders Get?",
-      "link": "https://www.ndtvprofit.com/markets/jsw-energy-ge-power-demerger-effective-jan-1-record-date-fixed-on-jan-15-what-will-shareholders-get-12539029",
-      "source": "NDTV Business",
-      "feed": "Pulse by Zerodha",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Upcoming IPOs: SEBI Approves Royal Chain, Shreejikrupa Project To Raise Rs 1,500-Crore Via Public Issues",
-      "link": "https://www.ndtvprofit.com/markets/upcoming-ipos-sebi-approves-royal-chain-shreejikrupa-project-to-raise-rs-1-500-crore-via-public-issues-12539021",
-      "source": "NDTV Business",
-      "feed": "Pulse by Zerodha",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
-      "source": "Economic Times",
-      "feed": "Pulse by Zerodha",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "FCNR(B) Deposits Drive Bulk Of $166.88 Billion RBI Swap Inflows; ECB Window Open Till Jan 15",
-      "link": "https://www.ndtvprofit.com/economy/fcnr-b-deposits-drive-bulk-of-166-88-billion-rbi-swap-inflows-ecb-window-open-till-jan-15-12538984",
-      "source": "NDTV Business",
-      "feed": "Pulse by Zerodha",
-      "date": "2027-01-01"
-    },
-    {
       "title": "Income Tax | Section 153C Assessments Quashed for Lack of Year-Specific Satisfaction: ITAT Delhi",
       "link": "https://taxguru.in/income-tax/section-153c-assessments-quashed-lack-year-specific-satisfaction-itat-delhi.html",
       "source": "TaxGuru",
       "feed": "TaxGuru",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "South Indian Bank Crosses Rs 1.35 Lakh Crore In Deposits, Gross Advances Reach Rs 1.14 Lakh Crore",
-      "link": "https://www.ndtvprofit.com/business/south-indian-bank-crosses-rs-1-35-lakh-crore-in-deposits-gross-advances-reach-rs-1-14-lakh-crore-12538629",
-      "source": "NDTV Business",
-      "feed": "Pulse by Zerodha",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "8.05% Interest On Floating Rate Savings Bonds: RBI Keeps January-June 2027 Rate Unchanged",
-      "link": "https://www.ndtvprofit.com/economy/8-05-interest-on-floating-rate-savings-bonds-rbi-keeps-january-june-2027-rate-unchanged-12538527",
-      "source": "NDTV Business",
-      "feed": "Pulse by Zerodha",
       "date": "2027-01-01"
     },
     {
@@ -195,34 +223,6 @@
       "link": "https://taxguru.in/goods-and-service-tax/gst-notice-covering-multiple-years-valid-limitation-not-breached-calcutta-high-court.html",
       "source": "TaxGuru",
       "feed": "TaxGuru",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "Tecnoglass soared 62% after InvestingPro’s fair value signal",
-      "link": "https://in.investing.com/news/stock-market-news/tecnoglass-soared-62-after-investingpros-fair-value-signal-93CH-5777990",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-      "link": "https://in.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5777989",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "InvestingPro flagged Vicor as overvalued before its 50% stock decline",
-      "link": "https://in.investing.com/news/stock-market-news/investingpro-flagged-vicor-as-overvalued-before-its-50-stock-decline-93CH-5777988",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
-      "date": "2027-01-01"
-    },
-    {
-      "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
-      "link": "https://in.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5777964",
-      "source": "Investing.com India",
-      "feed": "Investing.com India",
       "date": "2027-01-01"
     }
   ]
